@@ -1,0 +1,15 @@
+# Compiled binary
+uart_termios
+
+# Object files and build artefacts
+*.o
+*.a
+*.so
+*.out
+
+# Editor / OS junk
+*.swp
+*~
+.DS_Store
+.vscode/
+.idea/
