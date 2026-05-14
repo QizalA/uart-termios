@@ -7,6 +7,10 @@ and waits for incoming data using `select()` with a configurable timeout.
 It is intended as a clear, reusable reference for anyone learning serial
 I/O on Linux — every termios flag is explained inline.
 
+## Demo
+
+![uart-termios running in a terminal](docs/screenshot.png)
+
 ## Features
 
 - Configures baud rate, data bits, parity, stop bits, and flow control
@@ -103,16 +107,14 @@ output.
 
 ```
 .
-├── uart_termios.c   # the program
-├── README.md        # this file
-├── LICENSE          # MIT (optional, see below)
-└── .gitignore
+├── uart_termios.c     # the program
+├── README.md          # this file
+├── LICENSE            # MIT
+├── .gitignore
+└── docs/
+    └── screenshot.png
 ```
 
 ## License
 
 MIT — see `LICENSE`.
-# uart-termios
-# uart-termios
-# uart-termios
-# uart-termios
